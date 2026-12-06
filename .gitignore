@@ -1,0 +1,7 @@
+# Never commit real lead lists or private prospecting outputs
+ja-prospectados.csv
+coleta-*.csv
+*.log
+__pycache__/
+*.pyc
+.DS_Store
