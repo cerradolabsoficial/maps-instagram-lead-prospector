@@ -1,6 +1,9 @@
 # Never commit real lead lists or private prospecting outputs
 ja-prospectados.csv
 coleta-*.csv
+fila-envio-*.csv
+messages*.json
+!templates/messages.example.json
 *.log
 __pycache__/
 *.pyc
